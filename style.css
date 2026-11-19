@@ -34,8 +34,8 @@ body{
 	
 } 
 
-.top-image {
-	background-img: url("SDG-14.LOGO");
+.sdg-home .homepage-image {
+	background-image: url("images/SDG-14.LOGO");
 	position: absolute;
 	top: 20px;
 	right: 20px;
