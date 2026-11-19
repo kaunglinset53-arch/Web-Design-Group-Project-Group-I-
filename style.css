@@ -33,3 +33,12 @@ body{
 	text-align:center; 
 	
 } 
+
+.top-image {
+	position: absolute;
+	top: 20px;
+	right: 20px;
+	width: 150px;
+	height: 120px;
+	object-fit: cover;
+}
