@@ -1,0 +1,35 @@
+/* style.css*/ 
+
+
+.navbar{
+	padding : 10px ; 
+	text-align: right;
+	
+	a{
+		font-size: 30px;
+		color: #003B5C; 
+		margin-left: 25px;
+		text-decoration: none;
+	}
+}
+
+
+
+a:hover{
+	color: yellow; 
+}
+
+body{
+	background-image: url("oceanbg.jpg");
+	background-repeat:no-repeat;
+	background-attachment: fixed;
+	background-position: center; 
+	background-size: cover; 
+	
+}
+
+.header{
+	display: flex; 
+	text-align:center; 
+	
+} 
