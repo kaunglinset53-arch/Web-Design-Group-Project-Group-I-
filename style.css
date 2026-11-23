@@ -34,7 +34,7 @@ body{
 	
 } 
 
-.sdg-home .homepage-image {
+.homepage-image.sdg-home  {
 	background-image: url("images/SDG-14.jpeg");
 	position: absolute;
 	top: 20px;
