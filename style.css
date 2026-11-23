@@ -35,7 +35,7 @@ body{
 } 
 
 /* SDG-14 Homepage */
-.sdg-home image  {
+.sdg-home .top-image {
 	background-image: url("SDG-14.png");
 	position: absolute;
 	top: 20px;
