@@ -265,12 +265,7 @@
 
 /* footer*/
 
-.sdgfooter { 
-	background: #003B5C;
-  	color: #ffffff;
- 	text-align: center;
- 	padding: 24px;
-}
+
 
 /* SDG-14 Homepage */
 .sdg-home {
@@ -337,4 +332,11 @@
 	margin-bottom: 25px;
 	border-left: 6px solid #0077b6;
 	border-radius: 8px;
+}
+
+.sdgfooter { 
+	background: #003B5C;
+  	color: #ffffff;
+ 	text-align: center;
+ 	padding: 24px;
 }
