@@ -265,7 +265,7 @@
 
 /* footer*/
 
-.footer{ 
+.sdgfooter { 
 	background: #003B5C;
   	color: #ffffff;
  	text-align: center;
@@ -274,7 +274,7 @@
 
 /* SDG-14 Homepage */
 .sdg-home {
-	min-height: 100vh
+	min-height: 100vh;
 	display: grid;
 	grid-template-rows: auto 1fr auto;
 	font-family: sans-serif;
