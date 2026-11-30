@@ -347,3 +347,17 @@
  	text-align: center;
  	padding: 24px;
 }
+
+.h1sdg {
+	font-family: sans-serif;
+	font-size: 4rem;
+	text-align: center;
+	color: #023e8a;
+}
+
+.h3sdg {
+	text-align: center;
+	font-size: 2rem;
+	margin-top: 10px;
+	color: #0077b6;
+} 
