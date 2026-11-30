@@ -12,7 +12,7 @@
 
 	<div class="navbar"> 
 		<div class="navleft">
-			<img src="SDG-14.png" alt="logo" class="turtle-shot" height="45px" width="45px"> 
+			<img src="SDG-14.png" alt="logo" height="45" width="45"> 
 			<h3>Take Action</h3>
 		</div>
 		<nav class="navright">
@@ -76,9 +76,11 @@
 	const emailErr = document.getElementById("email-error");
 	emailErr.textContent="";
 	
+	const message = document.getElementById("message");
+	
 	let isValid = true;
 	
-	if(name === "" || name< 2){
+	if(name === "" || name.length < 2){
 		nameErr.textContent = "Please enter your name";
 		isValid = false;
 	}
@@ -88,14 +90,21 @@
 	}
 	
 	if(isValid){
-		message("Thanks for joining the cause");
-		return true;
+		message.textContent = "Thanks for joining the cause";
+		return false;
 	}else{
 		return false;
-	}
-}
+	
+        message.textContent = "Thanks, " + name + "! Your form has been submitted.";
+        message.style.color = "green";
+        document.getElementById("name").value = "";
+        document.getElementById("email").value = "";
+      }
+
+      return false;
+    }
   </script>
 
 </body>
 </html>
-
+	
