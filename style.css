@@ -263,8 +263,6 @@
 		
 }
 
-/* footer*/
-
 
 
 /* SDG-14 Homepage */
@@ -353,6 +351,7 @@
 	font-size: 4rem;
 	text-align: center;
 	color: #023e8a;
+	padding-top: 35px
 }
 
 .h3sdg {
