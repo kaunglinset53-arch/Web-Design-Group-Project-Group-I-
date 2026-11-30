@@ -362,4 +362,20 @@
 	color: #0077b6;
 } 
 
-.ocean-facts
+.ocean-facts button {
+	background-color: #0077b6;
+	color: white;
+	padding: 10px 20px;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+}
+
+.quiz button {
+	background-color: #0077b6;
+	color: white;
+	padding: 10px 20px;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+} 
