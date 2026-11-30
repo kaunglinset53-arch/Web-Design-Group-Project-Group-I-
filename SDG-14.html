@@ -22,13 +22,77 @@
 		<h1>SDG-14 Under The Water</h1>
 		<h3>Healthy Oceans, Healthy Planet</h3>
 		
-		<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+		<section class="content">
+			<p class="intro">Healthy Oceans and seas are essentials to our existence. They cover 70 percent of our planet and we rely on them for food, energy, and water. Yet, we have managed to do tremendous damage to the precious resources. We must protect them by eliminating pollution and overfishing and immediately start to responsibly manage and protect all marine life around the world</p>
 		
-		<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-		
+			<p class="second">The ocean is our planet's life support system, regulating the global climate and hosting nearly a million known species. while oceans and fisheries support our essential economic, social, and environmental needs, decades of irresponsible explitation have led to alarming degradaion.</p>
+		</section>
+
+		<section class="goals">
+			<h1 class="goals-heading">Why SDG-14 Matters</h1>
+
+			<div class="goal-card">
+				<h4>Protect Marine Life</h4>
+				<p>Redeuce pollution and protect habitats</p>
+			</div>
+
+			<div class="goal-card">
+				<h4>Sustainable Fishing</h4>
+				<p>Prevent overfishing and support coastal communities</p>
+			</div>
+
+			<div class="goal-card">
+				<h4>Redeuce Plastic Waste</h4>
+				<p>Keep oceans free from harmful pollution</p>
+			</div>
+		</section>
+
+		<section class="quiz">
+			<h2 class="quiz-heading">Ocean Quiz</h2>
+
+			<p>What percentage of the Earth is covered by water?</p>
+
+			<button onclick="checkAnswer('a')">50%</button>
+			<button onclick="checkAnswer('b')">70%</button>
+			<button onclick="checkAnswer('c')">30%</button>
+
+			<p id="quiz-results"></p>
+		</section>
+
+		<section class="ocean-facts">
+			<button onclick="showFact ()">Facts</button>
+			<p id="facts"></p>
+		</section>
 		
 		<footer>
 			<p>&copy; Ezekiel Lowo X26745569</p>
 		</footer>
+
+		<script>
+			const facts = [
+			"Over 70% of Earth is covered by water.",
+			"Coral reefs support thousand of marine life.",
+			"Plastic pollution damages marine ecosystem.",
+			"More than 80% of the ocean is still unexplored or unobserved.",
+			"Marine plants and organisms such as phytoplankton produce around half of the world's oxygen.",
+		];
+		
+		function showFact () {
+			
+			const random = Math.floor(Math.random() * facts.length);
+			
+			document.getElementById("facts").textContent = facts[random];
+		} 
+		
+		function checkAnswer(answer) {
+			if (answer === 'b') {
+				document.getElementById('quiz-results').textContent =
+				'Correct! over 70% of the earth is covered by water.';
+			} else { 
+				document.getElementById('quiz-results').textContent =
+					'Incorrect, Check facts for clues';
+			}
+		} 
+		</script>
 	</body>
 </html>
