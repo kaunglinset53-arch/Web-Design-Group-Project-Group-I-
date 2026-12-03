@@ -436,6 +436,220 @@ body.action-page .navright a:hover {
 	padding-top: 30px;
 	padding-bottom: 30px
 } 
+/* Start of Veronika Shamugia - contact.html */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Page basics like font, color and backgr.*/
+body {
+  font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+  color: #1e2a36;
+  background: #e6eef1;
+}
+
+/* main contact section*/
+.contact {
+  background: #e6eef1;
+  padding: 92px 96px 86px;
+}
+
+/* To divide in two column*/
+.contact-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 72px;
+  align-items: start;
+}
+/*left column*/
+.contact-copy {
+  padding-top: 8px;
+  max-width: 500px;
+}
+/* For main heading*/
+.contact-copy h1 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 50px;
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  color: #1a2430;
+  margin-bottom: 22px;
+}
+/* p under heading*/
+.contact-copy p {
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: #3b4854;
+  max-width: 470px;
+  margin-bottom: 48px;
+}
+/* h2 about social media*/
+.social h2 {
+  font-size: 15.5px;
+  font-weight: 700;
+  color: #1a2430;
+  margin-bottom: 20px;
+}
+/*lists of social media*/
+.social ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+/* SM links */
+.social a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #1a2430;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+/* for while you're tapping*/
+.social a:hover {
+  text-decoration: underline;
+}
+/* box around sm*/
+.icon {
+  width: 18px;
+  display: inline-flex;
+  justify-content: center;
+  color: #1a2430;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  padding-top: 4px;
+}
+/*style for form*/
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  border: none;
+  border-radius: 0;
+  background: #ffffff;
+  color: #1a2430;
+  font-family: inherit;
+  font-size: 14px;
+  padding: 15px 16px;
+  outline: none;
+}
+/* hint text to show wmpty field*/
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #9aa3ab;
+}
+/* currently selected field*/
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: 2px solid #1a2430;
+  outline-offset: 0;
+}
+/* name,last name, email*/
+.contact-form input {
+  height: 50px;
+}
+
+.contact-form input ~ input {
+  margin-top: 12px;
+}
+
+.contact-form input[type="email"] {
+  margin-top: 22px;
+}
+/*large text area*/
+.contact-form textarea {
+  margin-top: 22px;
+  height: 148px;
+  min-height: 148px;
+  resize: none;
+}
+/*send message button*/
+.contact-form button {
+  width: 100%;
+  border: none;
+  background: #0c1824;
+  color: #ffffff;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  padding: 16px 18px;
+  margin-top: 28px;
+  cursor: pointer;
+}
+/* message under button*/
+.form-status {
+  margin-top: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  color: #1a2430;
+}
+/* message but when error*/
+.form-status.error {
+  color: #8a2a2a;
+}
+/*map area*/
+.map {
+  width: 100%;
+  height: 260px;
+  background: #efeae2;
+}
+/*the gogole map*/
+.map iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+/*for phone or tablet*/
+@media (max-width: 900px) {
+  .contact {
+    padding: 56px 24px 48px;
+  }
+
+  .contact-inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .contact-copy {
+    max-width: none;
+  }
+
+  .contact-copy h1 {
+    font-size: 38px;
+  }
+
+  .map {
+    height: 240px;
+  }
+}
+/* Full-width navbar on my contact page only */
+body:has(.contact) .navbar {
+  margin-left: 0;
+}
+/* End of Veronika Shamugia - contact.html*/
 
   
 	
