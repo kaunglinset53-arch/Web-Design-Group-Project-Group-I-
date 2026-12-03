@@ -313,6 +313,7 @@
 	font-size: 20px;
 	font-weight: bold;
 	color: #0077b6;
+	margin-top: 20px;
 }
 
 .goals {
@@ -386,5 +387,4 @@
 	border-radius: 5px;
 	cursor: pointer;
 	padding-top: 30px;
-	padding-bottom: 30px
 } 
