@@ -1,3 +1,51 @@
+/*Brady Boylan style.css*/
+
+/*Base page theme*/
+body.action-page{
+  background-color: #f4f9fc;
+  color: #16324f;
+  font-family: Arial, sans-serif;
+}
+/*Universal navbar styling*/
+body.action-page .navbar {
+  margin-left: 0;
+}
+
+body.action-page .navright a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: bold;
+}
+
+body.action-page .navright a:hover {
+  text-decoration: underline;
+}
+
+.action-page h1, h2, h3 {
+  color: #0b4f6c;
+}
+
+.action-page footer {
+  background-color: #e2eff5;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+/*Action page banner centre image*/
+.beach-clean{
+	max-height:400px;
+	width:100%;
+	object-fit: cover;
+}
+/*column styling*/
+.col-md-4:hover{
+	color:#FF7F7F
+}
+
+/*End Brady Boylan - Take Action Page Styles*/
+
 /* style.css*/ 
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -10,7 +58,7 @@
 	color: white;
 	display: flex;
 	justify-content: space-between;
-	margin-left: 90 px;
+	margin-left: 90px;
 	position: sticky;
 	top: 0;
   
@@ -78,7 +126,7 @@
 	}
 
 	a{	
-		display: inline-bolck; 
+		display: inline-block; 
 		background-color:#082e9e; /*#082e9e;*/
 		font-size: 1.4em;
 		border:solid #082e9e 1px; 
@@ -313,7 +361,6 @@
 	font-size: 20px;
 	font-weight: bold;
 	color: #0077b6;
-	margin-top: 20px;
 }
 
 .goals {
@@ -387,4 +434,8 @@
 	border-radius: 5px;
 	cursor: pointer;
 	padding-top: 30px;
+	padding-bottom: 30px
 } 
+
+  
+	
