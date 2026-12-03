@@ -109,7 +109,31 @@
     </section>
   </main>
 
-  <script src="script.js"></script>
+  <script>
+  const form = document.getElementById("contact-form");
+  const status = document.getElementById("form-status");
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault(); // stop from reloading
+    
+
+    const firstName = document.getElementById("first-name").value.trim();
+    const lastName = document.getElementById("last-name").value.trim();
+    const message = document.getElementById("message").value.trim();
+
+    status.hidden = false; // show the message under the button
+
+    //  checks the required boxes and the email
+    if (firstName == "" || lastName == "" || message == "" || !form.checkValidity()) {
+      status.className = "form-status error";
+      status.textContent = "Please fill in all fields with a valid email.";
+    } else {
+      status.className = "form-status";
+      status.textContent = "Thank you!";
+      form.reset(); // empty it
+    }
+  });
+  </script>
   <div  class="navbar">
           <p>&copy; Veronika Shamugia.</p>
         </div>
