@@ -89,6 +89,10 @@ body.action-page .navright a:hover {
 	background-size: cover;
 }
 
+#ouroceanbody .navbar {
+	margin-left: 0;
+}
+
 /* body*/
 
 
