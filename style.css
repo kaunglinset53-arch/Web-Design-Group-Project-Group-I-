@@ -60,6 +60,10 @@ footer.site-footer {
   padding: 15px;
   margin-top: 30px;
 }
+
+.col-md-4:hover{
+	color:#FF7F7F;
+}
 /*End of Brady Boylan x26478452 style.css*/
 
 
