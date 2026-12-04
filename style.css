@@ -36,11 +36,6 @@ body.action-page{
 	object-fit: cover;
 }
 
-	/*Navbar fix*/
-body.action-page .navbar {
-  margin-left: 0 !important;
-  z-index: 10;
-}
 
 body.action-page .navleft h3 {
   color: #ffffff;
@@ -64,8 +59,9 @@ footer.site-footer {
 .col-md-4:hover{
 	color:#FF7F7F;
 }
+	
+/*End of Brady Boylan style.css*/
 
-/*End of Brady Boylan style.css*
 
 /* Start css  Kaung Lin Sat #26179881 */ 
 
