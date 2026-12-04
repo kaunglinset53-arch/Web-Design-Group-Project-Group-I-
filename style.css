@@ -1,50 +1,68 @@
 /*Brady Boylan style.css*/
 
+body.action-page .navbar {
+  margin-left: 0 !important;
+  z-index: 10;
+}
+
+body.action-page .navleft h3 {
+  color: #ffffff;
+}
+
+/*Headings*/
+.action-page h1,
+.action-page h2,
+.action-page h3 {
+  color: #0b4f6c;
+}
+
+/*Footer*/
+footer.site-footer {
+  background-color: #e2eff5;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
 /*Base page theme*/
 body.action-page{
   background-color: #f4f9fc;
   color: #16324f;
   font-family: Arial, sans-serif;
 }
-/*Universal navbar styling*/
-body.action-page .navbar {
-  margin-left: 0;
-}
 
-body.action-page .navright a {
-  color: #ffffff;
-  text-decoration: none;
-  margin: 0 12px;
-  font-weight: bold;
-}
-
-body.action-page .navright a:hover {
-  text-decoration: underline;
-}
-
-.action-page h1, h2, h3 {
-  color: #0b4f6c;
-}
-
-.action-page footer {
-  background-color: #e2eff5;
-  text-align: center;
-  padding: 15px;
-  margin-top: 30px;
-}
-
-/*Action page banner centre image*/
 .beach-clean{
 	max-height:400px;
 	width:100%;
 	object-fit: cover;
 }
-/*column styling*/
-.col-md-4:hover{
-	color:#FF7F7F
+
+	/*Navbar fix*/
+body.action-page .navbar {
+  margin-left: 0 !important;
+  z-index: 10;
 }
 
-/*End Brady Boylan - Take Action Page Styles*/
+body.action-page .navleft h3 {
+  color: #ffffff;
+}
+
+/*Headings*/
+.action-page h1,
+.action-page h2,
+.action-page h3 {
+  color: #0b4f6c;
+}
+
+/*Footer*/
+footer.site-footer {
+  background-color: #e2eff5;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+/*End of Brady Boylan style.css*/
+
+
 
 /* Start css  Kaung Lin Sat #26179881 */ 
 
