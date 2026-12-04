@@ -1,7 +1,7 @@
-/*Brady Boylan x26478452 style.css*/
+/*Brady Boylan style.css*/
 
 body.action-page .navbar {
-  margin-left: 0 !important;
+  margin-left: 0 !important; /*The line that fixes the bad indentation*/
   z-index: 10;
 }
 
@@ -64,9 +64,8 @@ footer.site-footer {
 .col-md-4:hover{
 	color:#FF7F7F;
 }
-/*End of Brady Boylan x26478452 style.css*/
 
-
+/*End of Brady Boylan style.css*
 
 /* Start css  Kaung Lin Sat #26179881 */ 
 
