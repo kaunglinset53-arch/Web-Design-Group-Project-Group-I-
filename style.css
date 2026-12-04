@@ -82,7 +82,7 @@ body.action-page .navright a:hover {
 
 
 #ouroceanbody{
-	background-image: url("bg1.jpg");
+	background-image: url("KLSbg1.jpg");
 	background-repeat:no-repeat;
 	background-attachment: fixed;
 	background-position:center; 
@@ -93,7 +93,7 @@ body.action-page .navright a:hover {
 
 
 
-
+/* Heading */
 .header{
 	min-height: 85vh;
 	display: flex;
@@ -108,6 +108,7 @@ body.action-page .navright a:hover {
  	
 } 
 
+/* style for left nav bar */
 .header-left{
 	margin-left: 50px;	
 	color: white;
@@ -165,6 +166,7 @@ body.action-page .navright a:hover {
 
 }
 
+/* Style for pop with image */
 .popup{
 
 	background-color: #082e9e;
@@ -175,6 +177,7 @@ body.action-page .navright a:hover {
 
 }
 
+/* Style for fact */
 .fact-block{
 	text-align: center;
 	margin-top: -25px;
@@ -211,7 +214,7 @@ body.action-page .navright a:hover {
 
 
 
-
+/* Style for threat */ 
 .threat-box{ 
 	text-align: center;
 	background-color: #7e9df9;
@@ -248,6 +251,7 @@ body.action-page .navright a:hover {
 
 }
 
+/* style for solution*/
 .solution-box{ 
 	text-align: center;
 	background-color: #5d7ddd;
@@ -285,6 +289,7 @@ body.action-page .navright a:hover {
 
 }
 
+/* style for help */
 .help{ 
 	text-align: center;
 	background-color: #d3daf0;
@@ -310,6 +315,8 @@ body.action-page .navright a:hover {
 	}
 		
 }
+
+/* style for footer*/
 
 .footer{ 
 	background: #003B5C;
